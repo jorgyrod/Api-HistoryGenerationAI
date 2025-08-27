@@ -1,0 +1,24 @@
+{
+  "name": "genai-stories-api",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js | pino-pretty",
+    "start": "NODE_ENV=production node src/server.js"
+  },
+  "keywords": [],
+  "author": "Jorge Luis Rodriguez",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "helmet": "^8.1.0",
+    "openai": "^5.16.0",
+    "pino": "^9.9.0",
+    "pino-pretty": "^10.3.1",
+    "zod": "^3.25.76"
+  }
+}
